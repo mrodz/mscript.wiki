@@ -26,5 +26,3 @@ If the <tt>msvc</tt> toolchain is not your default, you must specify the target 
 </details>
 
 ***
-
-## Fantastic! Let's code
