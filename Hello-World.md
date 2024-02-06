@@ -14,7 +14,8 @@ This method of printing will output to `stdout` and is buffered. Quick, dirty an
 Note: `print` is not a function. If you attempt to call it as such, ie. `print("goodnight")`, your code will not compile as `print` has not been defined.
 
 ## MScript v2 and onward
-The `print` keyword is deprecated starting in MScript v2. Instead, use the standard library's print method.
+The `print` keyword is deprecated starting in MScript v2. Instead, use the standard library's print method. Despite its deprecation, `print` will be used throughout the documentation for brevity.
+
 ```python
 import std
 std.print("Hello World!")
