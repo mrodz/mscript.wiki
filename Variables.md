@@ -1,4 +1,4 @@
-# Variables
+## Overview
 A variable in MScript is declared as follows:
 ```zig
 foo = "bar"
