@@ -680,7 +680,7 @@ const roll_die = fn() -> int? {
 }
 
 while true {
-	result = get roll_die()
+	result = get roll_die() # this will eventually return nil, and the program will panic
 	print result
 }
 ```
