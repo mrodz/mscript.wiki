@@ -1,10 +1,10 @@
-# Welcome to MScript!
+## Printing
 
 This is a language designed to be friendly to use, while also readily extensible for other developers to add their own DSL features.
 
 Let's dive in!
 
-## MScript v1
+### MScript v1
 In MScript v1, printing is done via the `print` keyword:
 ```python
 print "Hello World!"
@@ -13,7 +13,7 @@ This method of printing will output to `stdout` and is buffered. Quick, dirty an
 
 Note: `print` is not a function. If you attempt to call it as such, ie. `print("goodnight")`, your code will not compile as `print` has not been defined.
 
-## MScript v2 and onward
+### MScript v2 and onward
 The `print` keyword is deprecated starting in MScript v2. Instead, use the standard library's print method. Despite its deprecation, `print` will be used throughout the documentation for brevity.
 
 ```python
